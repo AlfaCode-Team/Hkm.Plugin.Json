@@ -1,0 +1,17 @@
+{
+  "name": "json",
+  "version": "1.0.0",
+  "solves": "json.codec",
+  "type": "module",
+
+  "description": "Reads and writes JSON over UTF-8 bytes, without going through a string.",
+
+  "requires": [],
+  "exposes": ["IJsonCodec"],
+
+  "config": [
+    { "key": "JSON_MAX_DEPTH", "type": "int", "default": 32 },
+    { "key": "JSON_WRITE_INDENTED", "type": "bool", "default": false },
+    { "key": "JSON_CAMEL_CASE", "type": "bool", "default": true }
+  ]
+}

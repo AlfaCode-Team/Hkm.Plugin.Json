@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    json.codec — JSON in and out, over UTF-8 bytes. System.Text.Json ships in the
+    shared framework, so this is still Base Class Library only.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Hkm.Plugin.Json</RootNamespace>
+    <AssemblyName>Hkm.Plugin.Json</AssemblyName>
+    <IsPackable>true</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="AlfacodeTeam.ServicePlatform.Kernel" Version="[$(HkmVersion)]" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="module.json" LogicalName="module.json" />
+  </ItemGroup>
+
+</Project>
